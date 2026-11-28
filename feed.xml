@@ -2,6 +2,69 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: njuj/driver-guard</title>
+      <link>https://github.com/njuj/driver-guard</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Find the kernel drivers on your PC that attackers use to switch off antivirus: LOLDrivers by hash and Authenticode, plus BYOVD-shaped drivers no catalogue lists yet. Read-only, zero dependencies. | 最后推送: 2026-11-28T22:06:03Z | 最后更新: 2026-11-28T22:11:37Z</description>
+      <pubDate>2026-11-28T23:16:17Z</pubDate>
+      <guid isPermaLink="true">https://github.com/njuj/driver-guard?new=1&amp;ts=1795907777</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: AmatorCode/SecTest</title>
+      <link>https://github.com/AmatorCode/SecTest</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: TestGPT3.5 | 最后推送: 2026-11-28T19:58:17Z | 最后更新: 2026-11-28T20:58:21Z</description>
+      <pubDate>2026-11-28T23:16:17Z</pubDate>
+      <guid isPermaLink="true">https://github.com/AmatorCode/SecTest?new=1&amp;ts=1795907777</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: v8k6b2jjps-prog/PPLcontrol</title>
+      <link>https://github.com/v8k6b2jjps-prog/PPLcontrol</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: POC ps1 library to explore kernel option | 最后推送: 2026-11-28T18:13:48Z | 最后更新: 2026-10-25T23:26:22Z</description>
+      <pubDate>2026-11-28T23:16:17Z</pubDate>
+      <guid isPermaLink="true">https://github.com/v8k6b2jjps-prog/PPLcontrol?new=1&amp;ts=1795907777</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: enhansome/enhansome-game-security</title>
+      <link>https://github.com/enhansome/enhansome-game-security</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-11-28T18:06:14Z | 最后更新: 2026-11-11T17:51:58Z</description>
+      <pubDate>2026-11-28T23:16:17Z</pubDate>
+      <guid isPermaLink="true">https://github.com/enhansome/enhansome-game-security?new=1&amp;ts=1795907777</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: HotCakeX/Harden-Windows-Security</title>
+      <link>https://github.com/HotCakeX/Harden-Windows-Security</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Harden Windows Safely, Securely using Official Supported Microsoft methods and proper explanation | Always up-to-date and works with the latest build of Windows | Provides tools and Guides for Personal, Enterprise, Government and Military security levels | SLSA Level 3 Compliant for Secure Development and Build Process | Apps Available on MS Store✨ | 最后推送: 2026-11-28T17:53:11Z | 最后更新: 2026-11-28T15:31:34Z</description>
+      <pubDate>2026-11-28T23:16:17Z</pubDate>
+      <guid isPermaLink="true">https://github.com/HotCakeX/Harden-Windows-Security?new=1&amp;ts=1795907777</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Codeee-man/driver-installer</title>
+      <link>https://github.com/Codeee-man/driver-installer</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: This is a a project for a driver updater for windows and unix based systems, it has been iteratively developed using Claude Opus 5.5 for development work and Gemini Hydrogen for prompt engineering | 最后推送: 2026-11-28T16:47:18Z | 最后更新: 2026-11-23T20:43:38Z</description>
+      <pubDate>2026-11-28T23:16:17Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Codeee-man/driver-installer?new=1&amp;ts=1795907777</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: BlueShield-Ch4rl13/DetectionLab</title>
+      <link>https://github.com/BlueShield-Ch4rl13/DetectionLab</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Catálogo de detecciones en Sigma (detection-as-code), validadas por CI y convertidas a Wazuh/Splunk/Elastic. Verificado con Atomic Red Team, con cobertura MITRE ATT&amp;CK medida y visualizable en Navigator. | 最后推送: 2026-11-28T14:50:54Z | 最后更新: 2026-11-12T15:24:11Z</description>
+      <pubDate>2026-11-28T23:16:17Z</pubDate>
+      <guid isPermaLink="true">https://github.com/BlueShield-Ch4rl13/DetectionLab?new=1&amp;ts=1795907777</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-11-28T23:14:21Z | 最后更新: 2026-11-28T21:05:25Z</description>
+      <pubDate>2026-11-28T23:16:17Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1795907777</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-11-28T08:57:07Z | 最后更新: 2026-11-28T21:35:29Z</description>
+      <pubDate>2026-11-28T23:16:17Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1795907777</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: medhatsaif010/horus-intel</title>
       <link>https://github.com/medhatsaif010/horus-intel</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: Signed threat-intel pack for Horus (CISA KEV, NVD, endoflife.date, Windows builds, LOLDrivers), rebuilt daily. | 最后推送: 2026-11-28T14:42:19Z | 最后更新: 2026-11-06T21:45:21Z</description>
@@ -133383,6 +133446,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 14:56:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:16:17 GMT</lastBuildDate>
   </channel>
 </rss>
