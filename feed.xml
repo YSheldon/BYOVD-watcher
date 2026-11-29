@@ -2,6 +2,90 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: YuanNeoMax/YuanGuardHV-SVM-Stealth-Hypervisor</title>
+      <link>https://github.com/YuanNeoMax/YuanGuardHV-SVM-Stealth-Hypervisor</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: AMD-V SVM/NPT stealth hypervisor (YuanGuardHV) | 最后推送: 2026-11-29T05:03:24Z | 最后更新: 2026-11-22T09:16:32Z</description>
+      <pubDate>2026-11-29T05:14:53Z</pubDate>
+      <guid isPermaLink="true">https://github.com/YuanNeoMax/YuanGuardHV-SVM-Stealth-Hypervisor?new=1&amp;ts=1795929293</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: BabyUta/roco-toolbox</title>
+      <link>https://github.com/BabyUta/roco-toolbox</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Roco Kingdom local packet-capture &amp; protocol analysis toolbox (capture -&gt; decrypt -&gt; readable compendium) | 最后推送: 2026-11-29T04:40:29Z | 最后更新: 2026-11-29T04:40:44Z</description>
+      <pubDate>2026-11-29T05:14:53Z</pubDate>
+      <guid isPermaLink="true">https://github.com/BabyUta/roco-toolbox?new=1&amp;ts=1795929293</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Twodragon0/Blog</title>
+      <link>https://github.com/Twodragon0/Blog</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Blog posting | 最后推送: 2026-11-29T04:20:40Z | 最后更新: 2026-11-12T05:41:28Z</description>
+      <pubDate>2026-11-29T05:14:53Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Twodragon0/Blog?new=1&amp;ts=1795929293</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: kernullist/kn-live-dbg</title>
+      <link>https://github.com/kernullist/kn-live-dbg</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Windows kernel research tool. Looks like a debugger, but it is not a debugger. It uses a kernel driver to provide a WinDbg-like live kernel debugging experience from a TUI console. | 最后推送: 2026-11-29T05:13:41Z | 最后更新: 2026-11-17T01:32:47Z</description>
+      <pubDate>2026-11-29T05:14:53Z</pubDate>
+      <guid isPermaLink="true">https://github.com/kernullist/kn-live-dbg?new=1&amp;ts=1795929293</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: 18891617377-sudo/chesuntoy</title>
+      <link>https://github.com/18891617377-sudo/chesuntoy</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Windows 深度卸载与驱动清理 | 最后推送: 2026-11-29T03:56:17Z | 最后更新: 2026-11-25T23:26:40Z</description>
+      <pubDate>2026-11-29T05:14:53Z</pubDate>
+      <guid isPermaLink="true">https://github.com/18891617377-sudo/chesuntoy?new=1&amp;ts=1795929293</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: shizukutanaka/AeroDriver</title>
+      <link>https://github.com/shizukutanaka/AeroDriver</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Windows driver manager with backup, restore and rollback. WPF app in 10 languages; source distribution. | 最后推送: 2026-11-29T03:05:17Z | 最后更新: 2026-11-14T14:51:46Z</description>
+      <pubDate>2026-11-29T05:14:53Z</pubDate>
+      <guid isPermaLink="true">https://github.com/shizukutanaka/AeroDriver?new=1&amp;ts=1795929293</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Nop3z/IOTsec-all-in-one</title>
+      <link>https://github.com/Nop3z/IOTsec-all-in-one</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: 收集IOT安全相关资料 | 最后推送: 2026-11-29T02:06:58Z | 最后更新: 2026-11-23T06:09:40Z</description>
+      <pubDate>2026-11-29T05:14:53Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Nop3z/IOTsec-all-in-one?new=1&amp;ts=1795929293</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Djalmajunior23/winlinx</title>
+      <link>https://github.com/Djalmajunior23/winlinx</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-11-29T01:59:51Z | 最后更新: 2026-11-23T03:23:27Z</description>
+      <pubDate>2026-11-29T05:14:53Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Djalmajunior23/winlinx?new=1&amp;ts=1795929293</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: drakeaxelrod/drakeaxelrod</title>
+      <link>https://github.com/drakeaxelrod/drakeaxelrod</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Profile Page github repository | 最后推送: 2026-11-28T23:22:43Z | 最后更新: 2026-11-12T01:03:39Z</description>
+      <pubDate>2026-11-29T05:14:53Z</pubDate>
+      <guid isPermaLink="true">https://github.com/drakeaxelrod/drakeaxelrod?new=1&amp;ts=1795929293</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: kj299/doze_sec</title>
+      <link>https://github.com/kj299/doze_sec</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-11-28T23:03:43Z | 最后更新: 2026-11-12T12:28:26Z</description>
+      <pubDate>2026-11-29T05:14:53Z</pubDate>
+      <guid isPermaLink="true">https://github.com/kj299/doze_sec?new=1&amp;ts=1795929293</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: nomi-sec/PoC-in-GitHub</title>
+      <link>https://github.com/nomi-sec/PoC-in-GitHub</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: 📡 PoC auto collect from GitHub. ⚠️ Be careful Malware. | 最后推送: 2026-11-29T01:51:19Z | 最后更新: 2026-11-29T04:53:57Z</description>
+      <pubDate>2026-11-29T05:14:53Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nomi-sec/PoC-in-GitHub?updated=1&amp;ts=1795929293</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: njuj/driver-guard</title>
+      <link>https://github.com/njuj/driver-guard</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Find the kernel drivers on your PC that attackers use to switch off antivirus: LOLDrivers by hash and Authenticode, plus BYOVD-shaped drivers no catalogue lists yet. Read-only, zero dependencies. | 最后推送: 2026-11-28T22:06:03Z | 最后更新: 2026-11-29T00:19:25Z</description>
+      <pubDate>2026-11-29T05:14:53Z</pubDate>
+      <guid isPermaLink="true">https://github.com/njuj/driver-guard?updated=1&amp;ts=1795929293</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: njuj/driver-guard</title>
       <link>https://github.com/njuj/driver-guard</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: Find the kernel drivers on your PC that attackers use to switch off antivirus: LOLDrivers by hash and Authenticode, plus BYOVD-shaped drivers no catalogue lists yet. Read-only, zero dependencies. | 最后推送: 2026-11-28T22:06:03Z | 最后更新: 2026-11-28T22:11:37Z</description>
@@ -133446,6 +133530,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:16:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:14:54 GMT</lastBuildDate>
   </channel>
 </rss>
