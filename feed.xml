@@ -2,6 +2,125 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: moe-naj/htb_writeups</title>
+      <link>https://github.com/moe-naj/htb_writeups</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Cyber Labs Writeups | 最后推送: 2026-11-30T16:13:08Z | 最后更新: 2026-11-11T17:00:19Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/moe-naj/htb_writeups?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: ProjectOS-system/.github</title>
+      <link>https://github.com/ProjectOS-system/.github</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Ecossistema autônomo de Engenharia de Software, Governança Técnica, Gestão Executiva e Memória Cognitiva para Agentes de IA. | 最后推送: 2026-11-30T15:41:46Z | 最后更新: 2026-11-05T16:43:44Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ProjectOS-system/.github?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: kernullist/kndbgx</title>
+      <link>https://github.com/kernullist/kndbgx</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: A WinDbg extension that adds a visual kernel investigation workspace for x64 targets: kernel callbacks, minifilters, driver objects and load history, process and handle cross-views, page and pool permissions, WFP, CPU state, snapshots and file evidence in retained, exportable result tabs. | 最后推送: 2026-11-30T15:15:41Z | 最后更新: 2026-11-27T16:23:15Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/kernullist/kndbgx?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: sauravbhattacharya001/WinSentinel</title>
+      <link>https://github.com/sauravbhattacharya001/WinSentinel</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Open-core Windows security auditing with 64 audit modules — hardening, misconfiguration, and threat checks. Free CLI &amp; Core on NuGet · winsentinel.ai | 最后推送: 2026-11-30T15:09:02Z | 最后更新: 2026-11-09T15:07:59Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/sauravbhattacharya001/WinSentinel?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: metalx1993/loldex</title>
+      <link>https://github.com/metalx1993/loldex</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Unified index of living-off-the-land techniques across Linux, Windows &amp; Active Directory — aggregating GTFOBins, LOLBAS, LOLAD &amp; WADComs. | 最后推送: 2026-11-30T15:02:21Z | 最后更新: 2026-11-14T06:18:41Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/metalx1993/loldex?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Antiratnik/Antirat-Toolkit</title>
+      <link>https://github.com/Antiratnik/Antirat-Toolkit</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-11-30T14:58:59Z | 最后更新: 2026-11-28T23:46:24Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Antiratnik/Antirat-Toolkit?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: tryhard-26/windows-piddb</title>
+      <link>https://github.com/tryhard-26/windows-piddb</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Volatility 3 plugin to parse nt!PiDDBCacheTable and recover erased PiDDBCacheEntry records via pointer-anchored orphan carving | 最后推送: 2026-11-30T12:57:36Z | 最后更新: 2026-11-26T14:18:42Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/tryhard-26/windows-piddb?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-11-30T09:40:58Z | 最后更新: 2026-11-30T15:14:02Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: zulloper/cve-poc</title>
+      <link>https://github.com/zulloper/cve-poc</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: CVE POC repo 자동 수집기 | 最后推送: 2026-11-30T08:49:17Z | 最后更新: 2026-11-17T12:31:01Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/zulloper/cve-poc?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Ghostasky/ALLStarRepo</title>
+      <link>https://github.com/Ghostasky/ALLStarRepo</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: 我所有star的repo | 最后推送: 2026-11-30T08:45:03Z | 最后更新: 2026-11-23T09:06:40Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Ghostasky/ALLStarRepo?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: didntchooseaname/loldrivers-database</title>
+      <link>https://github.com/didntchooseaname/loldrivers-database</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: LolDrivers Database is a project based on loldrivers.io with enhanced filtering, searching capabilities as well as a Microsoft drivers blocklist check. | 最后推送: 2026-11-30T08:34:54Z | 最后更新: 2026-11-25T15:35:26Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/didntchooseaname/loldrivers-database?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: 3ldidi94/Windows-AutoScan</title>
+      <link>https://github.com/3ldidi94/Windows-AutoScan</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: WinTriage: Read-only Windows triage tool: detects persistence mechanisms, activator/KMS traces, and signs of compromise. Bilingual (EN/FR) HTML + JSON report, baseline diffing, allowlist suppression, and a browser-based triage workflow. PowerShell 5.1 &amp; 7 compatible. | 最后推送: 2026-11-30T08:17:27Z | 最后更新: 2026-11-23T22:01:10Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/3ldidi94/Windows-AutoScan?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: CrimsonGlory/wairz</title>
+      <link>https://github.com/CrimsonGlory/wairz</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: A free (as in freedom) AI assisted firmware analysis tool | 最后推送: 2026-11-30T07:30:17Z | 最后更新: 2026-11-19T14:45:56Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/CrimsonGlory/wairz?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: 1llu50ry/Decompile</title>
+      <link>https://github.com/1llu50ry/Decompile</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: MCP (Model Context Protocol) server for game hacking &amp; reverse engineering. A structured knowledge base of 6.000+ skills with full source code archives, specialized agents, and workflow tools - designed to be plugged into Claude, Codex, Cursor, or any MCP-compatible client. | 最后推送: 2026-11-30T06:43:58Z | 最后更新: 2026-11-30T13:54:42Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/1llu50ry/Decompile?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: GhostTroops/TOP</title>
+      <link>https://github.com/GhostTroops/TOP</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: TOP All bugbounty pentesting CVE-2023- POC Exp  RCE example payload  Things | 最后推送: 2026-11-30T05:53:04Z | 最后更新: 2026-11-25T03:07:03Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/GhostTroops/TOP?new=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-11-30T17:42:29Z | 最后更新: 2026-11-30T06:09:10Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: nomi-sec/PoC-in-GitHub</title>
+      <link>https://github.com/nomi-sec/PoC-in-GitHub</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: 📡 PoC auto collect from GitHub. ⚠️ Be careful Malware. | 最后推送: 2026-11-30T13:58:42Z | 最后更新: 2026-11-30T10:38:52Z</description>
+      <pubDate>2026-11-30T18:09:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nomi-sec/PoC-in-GitHub?updated=1&amp;ts=1796062163</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: J1ezds/some-star</title>
       <link>https://github.com/J1ezds/some-star</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: github star 分类汇总 | 最后推送: 2026-11-30T05:42:18Z | 最后更新: 2026-11-14T06:42:12Z</description>
@@ -133747,6 +133866,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:51:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:09:23 GMT</lastBuildDate>
   </channel>
 </rss>
