@@ -2,6 +2,62 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: omihalych-coder/Windows11-Hybrid-MediaPipeline</title>
+      <link>https://github.com/omihalych-coder/Windows11-Hybrid-MediaPipeline</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Asymmetric Hybrid CPU Isolation (i9-14900HX, HT Off) &amp; DWM/Audio Pipeline Research | 最后推送: 2026-12-05T23:02:56Z | 最后更新: 2026-11-28T18:52:31Z</description>
+      <pubDate>2026-12-05T23:45:40Z</pubDate>
+      <guid isPermaLink="true">https://github.com/omihalych-coder/Windows11-Hybrid-MediaPipeline?new=1&amp;ts=1796514340</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: w00tzenheimer/feed</title>
+      <link>https://github.com/w00tzenheimer/feed</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: An auto updating feed based on the folks I follow in case I miss something. | 最后推送: 2026-12-05T22:59:43Z | 最后更新: 2026-11-25T03:35:39Z</description>
+      <pubDate>2026-12-05T23:45:40Z</pubDate>
+      <guid isPermaLink="true">https://github.com/w00tzenheimer/feed?new=1&amp;ts=1796514340</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: BahaaElden96/windows-security-check</title>
+      <link>https://github.com/BahaaElden96/windows-security-check</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Full Windows security check prompt for Claude | 最后推送: 2026-12-05T19:52:23Z | 最后更新: 2026-12-05T19:49:12Z</description>
+      <pubDate>2026-12-05T23:45:40Z</pubDate>
+      <guid isPermaLink="true">https://github.com/BahaaElden96/windows-security-check?new=1&amp;ts=1796514340</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: amitvijayan/kql-threat-hunting</title>
+      <link>https://github.com/amitvijayan/kql-threat-hunting</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Threat hunting queries (Defender KQL + Splunk SPL), organized by technique | 最后推送: 2026-12-05T17:06:53Z | 最后更新: 2026-11-12T12:14:28Z</description>
+      <pubDate>2026-12-05T23:45:40Z</pubDate>
+      <guid isPermaLink="true">https://github.com/amitvijayan/kql-threat-hunting?new=1&amp;ts=1796514340</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: v8k6b2jjps-prog/PPLcontrol</title>
+      <link>https://github.com/v8k6b2jjps-prog/PPLcontrol</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: POC ps1 library to explore kernel option | 最后推送: 2026-12-05T15:26:12Z | 最后更新: 2026-10-25T23:26:22Z</description>
+      <pubDate>2026-12-05T23:45:40Z</pubDate>
+      <guid isPermaLink="true">https://github.com/v8k6b2jjps-prog/PPLcontrol?new=1&amp;ts=1796514340</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: BlueShield-Ch4rl13/DetectionLab</title>
+      <link>https://github.com/BlueShield-Ch4rl13/DetectionLab</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Catálogo de detecciones en Sigma (detection-as-code), validadas por CI y convertidas a Wazuh/Splunk/Elastic. Verificado con Atomic Red Team, con cobertura MITRE ATT&amp;CK medida y visualizable en Navigator. | 最后推送: 2026-12-05T14:58:38Z | 最后更新: 2026-11-12T15:24:11Z</description>
+      <pubDate>2026-12-05T23:45:40Z</pubDate>
+      <guid isPermaLink="true">https://github.com/BlueShield-Ch4rl13/DetectionLab?new=1&amp;ts=1796514340</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: nomi-sec/PoC-in-GitHub</title>
+      <link>https://github.com/nomi-sec/PoC-in-GitHub</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: 📡 PoC auto collect from GitHub. ⚠️ Be careful Malware. | 最后推送: 2026-12-05T19:54:03Z | 最后更新: 2026-12-05T17:07:26Z</description>
+      <pubDate>2026-12-05T23:45:40Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nomi-sec/PoC-in-GitHub?updated=1&amp;ts=1796514340</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-05T13:03:47Z | 最后更新: 2026-12-05T22:30:39Z</description>
+      <pubDate>2026-12-05T23:45:40Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1796514340</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: killvxk/gitweekly</title>
       <link>https://github.com/killvxk/gitweekly</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: 收集各种有趣的github项目 | 最后推送: 2026-12-05T13:49:44Z | 最后更新: 2026-12-04T02:55:14Z</description>
@@ -134692,6 +134748,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:05:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:45:41 GMT</lastBuildDate>
   </channel>
 </rss>
