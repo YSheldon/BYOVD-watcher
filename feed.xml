@@ -2,6 +2,104 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: kj299/doze_sec</title>
+      <link>https://github.com/kj299/doze_sec</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-06T23:07:49Z | 最后更新: 2026-11-12T12:28:26Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/kj299/doze_sec?new=1&amp;ts=1796601074</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Vitorius-Crazy-Alchemy/Crazy-Alchemy-AV</title>
+      <link>https://github.com/Vitorius-Crazy-Alchemy/Crazy-Alchemy-AV</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Crazy Alchemy AV &amp; Firewall | 最后推送: 2026-12-06T22:56:30Z | 最后更新: 2026-12-06T07:20:50Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Vitorius-Crazy-Alchemy/Crazy-Alchemy-AV?new=1&amp;ts=1796601074</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: JFR-C/Windows-Penetration-Testing</title>
+      <link>https://github.com/JFR-C/Windows-Penetration-Testing</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Technical notes, AD pentest methodology, list of tools, scripts and Windows commands that are useful for internal penetration tests and assumed breach exercises (red teaming). | 最后推送: 2026-12-06T22:26:28Z | 最后更新: 2026-12-06T03:30:06Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/JFR-C/Windows-Penetration-Testing?new=1&amp;ts=1796601074</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: grisuno/CVE-2022-22077</title>
+      <link>https://github.com/grisuno/CVE-2022-22077</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: CVE-2022-22077 is a high-severity vulnerability (CVSS score 7.8) affecting the RTCore64.sys driver distributed with MSI Center | 最后推送: 2026-12-06T21:59:29Z | 最后更新: 2026-12-04T02:42:53Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/grisuno/CVE-2022-22077?new=1&amp;ts=1796601074</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: mescobarcl/jadi</title>
+      <link>https://github.com/mescobarcl/jadi</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Offline vulnerability scanner for mounted backups and live filesystems. 12 ecosystem scanners, 418K+ vulnerabilities (NVD, OSV, GHSA, MSRC, KEV), 7 output formats including vScan compatible JSON. | 最后推送: 2026-12-06T20:01:14Z | 最后更新: 2026-06-25T20:57:46Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/mescobarcl/jadi?new=1&amp;ts=1796601074</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: rahmoongats/game-hacking-skill</title>
+      <link>https://github.com/rahmoongats/game-hacking-skill</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Agent skill for game cheat development on any engine: recon, research sources, offsets, W2S, ESP/aimbot/trainer patterns, and anti-cheat-aware read paths. | 最后推送: 2026-12-06T17:29:35Z | 最后更新: 2026-12-06T17:29:52Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/rahmoongats/game-hacking-skill?new=1&amp;ts=1796601074</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: amitvijayan/kql-threat-hunting</title>
+      <link>https://github.com/amitvijayan/kql-threat-hunting</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Threat hunting queries (Defender KQL + Splunk SPL), organized by technique | 最后推送: 2026-12-06T17:05:05Z | 最后更新: 2026-11-12T12:14:28Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/amitvijayan/kql-threat-hunting?new=1&amp;ts=1796601074</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: shizukutanaka/AeroDriver</title>
+      <link>https://github.com/shizukutanaka/AeroDriver</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Windows driver manager with backup, restore and rollback. WPF app in 10 languages; source distribution. | 最后推送: 2026-12-06T16:05:53Z | 最后更新: 2026-11-14T14:51:46Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/shizukutanaka/AeroDriver?new=1&amp;ts=1796601074</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: LegiteriumZ/BYOVDSigningKit</title>
+      <link>https://github.com/LegiteriumZ/BYOVDSigningKit</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: BYOVDSigningKit for skidder | 最后推送: 2026-12-06T16:00:44Z | 最后更新: 2026-12-06T16:00:48Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/LegiteriumZ/BYOVDSigningKit?new=1&amp;ts=1796601074</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: BlueShield-Ch4rl13/DetectionLab</title>
+      <link>https://github.com/BlueShield-Ch4rl13/DetectionLab</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Catálogo de detecciones en Sigma (detection-as-code), validadas por CI y convertidas a Wazuh/Splunk/Elastic. Verificado con Atomic Red Team, con cobertura MITRE ATT&amp;CK medida y visualizable en Navigator. | 最后推送: 2026-12-06T14:58:03Z | 最后更新: 2026-11-12T15:24:11Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/BlueShield-Ch4rl13/DetectionLab?new=1&amp;ts=1796601074</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: jhon2f/fortnite-ac-reversal</title>
+      <link>https://github.com/jhon2f/fortnite-ac-reversal</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Reverse-engineering notes on Fortnite's full anti-cheat stack: EAC (classic + EOS), Fortnite's own integrity layer, HWID / fingerprint surface, ban-trace cleaner map, and EAC emulation PoC. Current-build (late-2026). | 最后推送: 2026-12-06T23:23:32Z | 最后更新: 2026-12-06T19:45:40Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/jhon2f/fortnite-ac-reversal?updated=1&amp;ts=1796601074</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-06T23:40:20Z | 最后更新: 2026-12-06T15:30:44Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1796601074</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: nomi-sec/PoC-in-GitHub</title>
+      <link>https://github.com/nomi-sec/PoC-in-GitHub</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: 📡 PoC auto collect from GitHub. ⚠️ Be careful Malware. | 最后推送: 2026-12-06T19:54:57Z | 最后更新: 2026-12-06T21:59:30Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nomi-sec/PoC-in-GitHub?updated=1&amp;ts=1796601075</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-06T08:38:33Z | 最后更新: 2026-12-06T16:16:06Z</description>
+      <pubDate>2026-12-06T23:51:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1796601075</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: sidharth-v-s/AdaptixBOFKit</title>
       <link>https://github.com/sidharth-v-s/AdaptixBOFKit</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: AdaptixBOFKit | 最后推送: 2026-12-06T15:01:14Z | 最后更新: 2026-12-04T02:26:28Z</description>
@@ -134895,6 +134993,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:05:45 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:51:15 GMT</lastBuildDate>
   </channel>
 </rss>
