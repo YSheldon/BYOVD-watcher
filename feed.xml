@@ -2,6 +2,146 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: user23333/kaka</title>
+      <link>https://github.com/user23333/kaka</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: For personal use only | 最后推送: 2026-12-15T13:38:25Z | 最后更新: 2026-12-09T12:40:48Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/user23333/kaka?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Airbench/AirNotch</title>
+      <link>https://github.com/Airbench/AirNotch</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Ultra-lightweight (~1.3 MB) native Windows desktop notch &amp; floating island utility written in Rust + Win32 + Direct2D with 10 modular tabs | 最后推送: 2026-12-15T13:35:51Z | 最后更新: 2026-12-12T21:42:44Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Airbench/AirNotch?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: ctrlaltdean/flintek-sigma-rules</title>
+      <link>https://github.com/ctrlaltdean/flintek-sigma-rules</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Sigma detection rules for current threat intel / incidents (FLINTEK) | 最后推送: 2026-12-15T13:18:43Z | 最后更新: 2026-12-15T01:16:27Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ctrlaltdean/flintek-sigma-rules?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Gooriend/unbolt</title>
+      <link>https://github.com/Gooriend/unbolt</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Extreme force uninstaller and residue cleaner for Windows - Rust core + Tauri v2 GUI + CLI | 最后推送: 2026-12-15T12:21:44Z | 最后更新: 2026-12-15T12:20:14Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Gooriend/unbolt?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: azdabat/azdabat</title>
+      <link>https://github.com/azdabat/azdabat</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Advanced SOC, Incident Response and Threat Intelligence research/Engineering. Detection logic/Engineering, attack chains and MITRE-mapped artefacts. | 最后推送: 2026-12-15T10:47:23Z | 最后更新: 2026-11-08T04:48:15Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/azdabat/azdabat?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: yPin9/Learning-with-Claude</title>
+      <link>https://github.com/yPin9/Learning-with-Claude</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-15T10:44:44Z | 最后更新: 2026-12-15T13:29:13Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yPin9/Learning-with-Claude?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Barnes70/TLCTC</title>
+      <link>https://github.com/Barnes70/TLCTC</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Top Level Cyber Threat Clusters Reference | 最后推送: 2026-12-15T12:41:52Z | 最后更新: 2026-11-11T21:59:23Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Barnes70/TLCTC?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-15T09:05:36Z | 最后更新: 2026-12-15T10:40:39Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: azdabat/Minimum-Truth-Detection-Framework-ADX-Validated-Composite-Rules</title>
+      <link>https://github.com/azdabat/Minimum-Truth-Detection-Framework-ADX-Validated-Composite-Rules</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Risk-Based Alerting, Composite Scoring, and Resilience | 最后推送: 2026-12-15T07:28:25Z | 最后更新: 2026-11-12T03:14:13Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/azdabat/Minimum-Truth-Detection-Framework-ADX-Validated-Composite-Rules?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: jhon2f/hypermap</title>
+      <link>https://github.com/jhon2f/hypermap</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Windows x64 manual kernel driver mapper (ThrottleStop BYOVD) | 最后推送: 2026-12-15T07:28:05Z | 最后更新: 2026-12-15T06:03:17Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/jhon2f/hypermap?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: NGlory7/IsThereAnyone</title>
+      <link>https://github.com/NGlory7/IsThereAnyone</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-15T07:03:12Z | 最后更新: 2026-12-13T23:30:05Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/NGlory7/IsThereAnyone?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: killvxk/gitweekly</title>
+      <link>https://github.com/killvxk/gitweekly</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: 收集各种有趣的github项目 | 最后推送: 2026-12-15T04:35:41Z | 最后更新: 2026-12-13T04:56:16Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/killvxk/gitweekly?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: RanaKhan77/awesome-cyber-security-heaven</title>
+      <link>https://github.com/RanaKhan77/awesome-cyber-security-heaven</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Awesome Cyber Security Heaven — one of the larger curated lists of free cybersecurity resources: pentest, OSINT, threat intel, DFIR, DevSecOps, AI/LLM security. Free, open-source &amp; free-tier. License-verified. | 最后推送: 2026-12-15T01:38:33Z | 最后更新: 2026-11-29T13:14:39Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/RanaKhan77/awesome-cyber-security-heaven?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: SamsonCyber/nemesiis-ir-suite</title>
+      <link>https://github.com/SamsonCyber/nemesiis-ir-suite</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Modular PowerShell triage, evidence acquisition, remediation, Defender XDR KQL library, and unified threat intel for NemesIIS (CVE-2026-142748), CVE-2026-105519, and IIS2Bleed (CVE-2026-145705) | 最后推送: 2026-12-15T00:33:46Z | 最后更新: 2026-12-14T21:51:13Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/SamsonCyber/nemesiis-ir-suite?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: BenjiTrapp/transportable-detonation-chamber</title>
+      <link>https://github.com/BenjiTrapp/transportable-detonation-chamber</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: 💣 Boxed Windows 11 malware detonation lab - Vagrant + Hyper-V powered, with Detonator, Fibratus (ETW), Rustinel (Sigma/YARA/IOC), LitterBox and a unified Web UI for automated sample analysis | 最后推送: 2026-12-15T12:47:29Z | 最后更新: 2026-11-11T22:06:25Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/BenjiTrapp/transportable-detonation-chamber?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: elvys9/Powershell-Vulnerability-Scanner</title>
+      <link>https://github.com/elvys9/Powershell-Vulnerability-Scanner</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Read-only Windows 11 (Home/Pro) security configuration scanner in PowerShell 5.1 &amp; WPF. Audits 18 CIS-aligned security controls with JSON/HTML export. | 最后推送: 2026-12-14T20:48:48Z | 最后更新: 2026-11-19T13:18:24Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/elvys9/Powershell-Vulnerability-Scanner?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: metalx1993/loldex</title>
+      <link>https://github.com/metalx1993/loldex</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Unified index of living-off-the-land techniques across Linux, Windows &amp; Active Directory — aggregating GTFOBins, LOLBAS, LOLAD &amp; WADComs. | 最后推送: 2026-12-14T20:26:31Z | 最后更新: 2026-11-14T06:18:41Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/metalx1993/loldex?new=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-15T12:42:50Z | 最后更新: 2026-12-15T04:11:46Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: HydraDragonAntivirus/HydraDragonAntivirus</title>
+      <link>https://github.com/HydraDragonAntivirus/HydraDragonAntivirus</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Dynamic and static analysis with Real Time Malware Analysis with Antivirus for Windows, including open-source XDR (3 EDR projects), ClamAV, YARA-X, machine learning AI, behavioral analysis, Unpacker, Deobfuscator, Decompiler, website signatures, Ghidra, Suricata, Sigma, Kernel, Hypervisior based protection and much more than you can imagine. | 最后推送: 2026-12-15T12:19:06Z | 最后更新: 2026-12-15T11:19:57Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/HydraDragonAntivirus/HydraDragonAntivirus?updated=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: nomi-sec/PoC-in-GitHub</title>
+      <link>https://github.com/nomi-sec/PoC-in-GitHub</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: 📡 PoC auto collect from GitHub. ⚠️ Be careful Malware. | 最后推送: 2026-12-15T07:57:29Z | 最后更新: 2026-12-15T13:19:04Z</description>
+      <pubDate>2026-12-15T13:38:47Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nomi-sec/PoC-in-GitHub?updated=1&amp;ts=1797341927</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: J1ezds/some-star</title>
       <link>https://github.com/J1ezds/some-star</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: github star 分类汇总 | 最后推送: 2026-12-14T11:57:56Z | 最后更新: 2026-12-07T08:07:44Z</description>
@@ -136589,6 +136729,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:06:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:38:48 GMT</lastBuildDate>
   </channel>
 </rss>
