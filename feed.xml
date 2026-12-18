@@ -2,6 +2,69 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: account-IlIl/BLINK</title>
+      <link>https://github.com/account-IlIl/BLINK</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Blink by ox0n - external FiveM cheat and injection detector for staff screenshares. Scan - Detect - Investigate. | 最后推送: 2026-12-18T17:16:28Z | 最后更新: 2026-12-18T17:16:36Z</description>
+      <pubDate>2026-12-18T17:17:57Z</pubDate>
+      <guid isPermaLink="true">https://github.com/account-IlIl/BLINK?new=1&amp;ts=1797614277</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: amitvijayan/kql-threat-hunting</title>
+      <link>https://github.com/amitvijayan/kql-threat-hunting</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Threat hunting queries (Defender KQL + Splunk SPL), organized by technique | 最后推送: 2026-12-18T16:52:49Z | 最后更新: 2026-11-12T12:14:28Z</description>
+      <pubDate>2026-12-18T17:17:57Z</pubDate>
+      <guid isPermaLink="true">https://github.com/amitvijayan/kql-threat-hunting?new=1&amp;ts=1797614277</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: asdfghjkl-cmd-wq/deep-freeze-killer</title>
+      <link>https://github.com/asdfghjkl-cmd-wq/deep-freeze-killer</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-18T16:01:41Z | 最后更新: 2026-12-18T15:48:40Z</description>
+      <pubDate>2026-12-18T17:17:57Z</pubDate>
+      <guid isPermaLink="true">https://github.com/asdfghjkl-cmd-wq/deep-freeze-killer?new=1&amp;ts=1797614277</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: indocanadian416/CyberDetect</title>
+      <link>https://github.com/indocanadian416/CyberDetect</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-18T15:29:40Z | 最后更新: 2026-11-19T17:23:14Z</description>
+      <pubDate>2026-12-18T17:17:57Z</pubDate>
+      <guid isPermaLink="true">https://github.com/indocanadian416/CyberDetect?new=1&amp;ts=1797614277</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: wwwwwwwwwwwwwwy/chegan-detection-tool</title>
+      <link>https://github.com/wwwwwwwwwwwwwwy/chegan-detection-tool</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: 车干的检测工具 · SilverFox Sentinel｜Windows 本机行为监测：进程 / 联网心跳 / 系统痕迹 / 内核事件与注入扫描 / 应急隔离。 | 最后推送: 2026-12-18T16:24:00Z | 最后更新: 2026-12-16T15:29:51Z</description>
+      <pubDate>2026-12-18T17:17:57Z</pubDate>
+      <guid isPermaLink="true">https://github.com/wwwwwwwwwwwwwwy/chegan-detection-tool?new=1&amp;ts=1797614277</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: digital-bombyx/smoky</title>
+      <link>https://github.com/digital-bombyx/smoky</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Open-source on-demand antivirus for Windows: YARA and ClamAV file scanning, compromise hunting in processes, memory, persistence and drivers, and Sigma rules on event logs, mapped to MITRE ATT&amp;CK. | 最后推送: 2026-12-18T14:24:43Z | 最后更新: 2026-12-17T14:09:37Z</description>
+      <pubDate>2026-12-18T17:17:57Z</pubDate>
+      <guid isPermaLink="true">https://github.com/digital-bombyx/smoky?new=1&amp;ts=1797614277</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: BlueShield-Ch4rl13/DetectionLab</title>
+      <link>https://github.com/BlueShield-Ch4rl13/DetectionLab</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Catálogo de detecciones en Sigma (detection-as-code), validadas por CI y convertidas a Wazuh/Splunk/Elastic. Verificado con Atomic Red Team, con cobertura MITRE ATT&amp;CK medida y visualizable en Navigator. | 最后推送: 2026-12-18T11:50:17Z | 最后更新: 2026-11-12T15:24:11Z</description>
+      <pubDate>2026-12-18T17:17:57Z</pubDate>
+      <guid isPermaLink="true">https://github.com/BlueShield-Ch4rl13/DetectionLab?new=1&amp;ts=1797614277</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-18T17:10:44Z | 最后更新: 2026-12-18T14:51:23Z</description>
+      <pubDate>2026-12-18T17:17:57Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1797614277</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: nomi-sec/PoC-in-GitHub</title>
+      <link>https://github.com/nomi-sec/PoC-in-GitHub</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: 📡 PoC auto collect from GitHub. ⚠️ Be careful Malware. | 最后推送: 2026-12-18T14:00:05Z | 最后更新: 2026-12-18T12:37:32Z</description>
+      <pubDate>2026-12-18T17:17:57Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nomi-sec/PoC-in-GitHub?updated=1&amp;ts=1797614278</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: CFVASXA/Receipt-Injector</title>
       <link>https://github.com/CFVASXA/Receipt-Injector</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: Receipt Injector：SYS(C) 驱动 + C++ 核心 + C# WPF 界面的 Windows 注入与诊断工程 | 最后推送: 2026-12-18T11:35:01Z | 最后更新: 2026-12-12T13:23:40Z</description>
@@ -137520,6 +137583,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:54:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:17:58 GMT</lastBuildDate>
   </channel>
 </rss>
