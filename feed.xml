@@ -2,6 +2,83 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: v8k6b2jjps-prog/KernelDriver</title>
+      <link>https://github.com/v8k6b2jjps-prog/KernelDriver</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: KernelHelper Driver Project | 最后推送: 2026-12-19T10:58:06Z | 最后更新: 2026-12-06T23:13:23Z</description>
+      <pubDate>2026-12-19T11:24:33Z</pubDate>
+      <guid isPermaLink="true">https://github.com/v8k6b2jjps-prog/KernelDriver?new=1&amp;ts=1797679473</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: cfrmstf3-ctrl/GHOST-DEFENDER</title>
+      <link>https://github.com/cfrmstf3-ctrl/GHOST-DEFENDER</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Ghost Defender — Rust + Ring-0 WDK/eBPF Commercial Antivirus &amp; EDR (50% Bundle Partner of Ghost Detection Pro) | 最后推送: 2026-12-19T10:57:48Z | 最后更新: 2026-12-19T10:57:52Z</description>
+      <pubDate>2026-12-19T11:24:33Z</pubDate>
+      <guid isPermaLink="true">https://github.com/cfrmstf3-ctrl/GHOST-DEFENDER?new=1&amp;ts=1797679473</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: kernullist/kn-live-dbg</title>
+      <link>https://github.com/kernullist/kn-live-dbg</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Windows kernel research tool. Looks like a debugger, but it is not a debugger. It uses a kernel driver to provide a WinDbg-like live kernel debugging experience from a TUI console. | 最后推送: 2026-12-19T11:04:37Z | 最后更新: 2026-12-03T08:28:59Z</description>
+      <pubDate>2026-12-19T11:24:33Z</pubDate>
+      <guid isPermaLink="true">https://github.com/kernullist/kn-live-dbg?new=1&amp;ts=1797679473</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: nie2100/40hx-unlock-recovery</title>
+      <link>https://github.com/nie2100/40hx-unlock-recovery</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: CMP 40HX 解锁状态恢复手册（本机实测：算力解锁 + PCIe Gen2 x16） | 最后推送: 2026-12-19T08:59:43Z | 最后更新: 2026-12-17T14:22:17Z</description>
+      <pubDate>2026-12-19T11:24:33Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nie2100/40hx-unlock-recovery?new=1&amp;ts=1797679473</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: IHackPy/CyberFeed</title>
+      <link>https://github.com/IHackPy/CyberFeed</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Self-updating daily Cybersecurity &amp; Threat Intelligence Brain Map aggregating CISA KEV, NVD CVEs, NIST, and threat feeds via Gemini AI &amp; Cytoscape.js. | 最后推送: 2026-12-19T07:32:09Z | 最后更新: 2026-12-12T15:45:07Z</description>
+      <pubDate>2026-12-19T11:24:33Z</pubDate>
+      <guid isPermaLink="true">https://github.com/IHackPy/CyberFeed?new=1&amp;ts=1797679473</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: didntchooseaname/loldrivers-database</title>
+      <link>https://github.com/didntchooseaname/loldrivers-database</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: LolDrivers Database is a project based on loldrivers.io with enhanced filtering, searching capabilities as well as a Microsoft drivers blocklist check. | 最后推送: 2026-12-19T05:22:27Z | 最后更新: 2026-12-14T13:27:58Z</description>
+      <pubDate>2026-12-19T11:24:33Z</pubDate>
+      <guid isPermaLink="true">https://github.com/didntchooseaname/loldrivers-database?new=1&amp;ts=1797679473</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: l0n3m4n/SearchToolkit</title>
+      <link>https://github.com/l0n3m4n/SearchToolkit</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: SearchToolkit is advanced collection of tools, hardwares, resources and cheatsheets useful for Pentester, Red Teamer, Bug Hunter, Forensics, LAW enforcers etc.  | 最后推送: 2026-12-19T03:48:48Z | 最后更新: 2026-12-03T22:47:03Z</description>
+      <pubDate>2026-12-19T11:24:33Z</pubDate>
+      <guid isPermaLink="true">https://github.com/l0n3m4n/SearchToolkit?new=1&amp;ts=1797679473</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: GhostTroops/TOP</title>
+      <link>https://github.com/GhostTroops/TOP</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: TOP All bugbounty pentesting CVE-2023- POC Exp  RCE example payload  Things | 最后推送: 2026-12-19T03:40:43Z | 最后更新: 2026-12-18T18:18:05Z</description>
+      <pubDate>2026-12-19T11:24:33Z</pubDate>
+      <guid isPermaLink="true">https://github.com/GhostTroops/TOP?new=1&amp;ts=1797679473</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: oyesanyf/AgentOctopus</title>
+      <link>https://github.com/oyesanyf/AgentOctopus</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Single-binary Rust deterministic agent containment runtime complementing google/agentmesh: AWS Cedar, Wasmtime, OS sandboxes, RT-ASP, universal all-OS kernel patcher &amp; zero-breakout shield, &lt;2ms pre-spawn REA gate, and UnifiedSecurityShield (SBOM + runtime guard). | 最后推送: 2026-12-19T03:07:01Z | 最后更新: 2026-11-22T11:49:14Z</description>
+      <pubDate>2026-12-19T11:24:33Z</pubDate>
+      <guid isPermaLink="true">https://github.com/oyesanyf/AgentOctopus?new=1&amp;ts=1797679473</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-19T10:38:00Z | 最后更新: 2026-12-19T09:41:21Z</description>
+      <pubDate>2026-12-19T11:24:33Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1797679473</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: brucesongs/kali-claw</title>
+      <link>https://github.com/brucesongs/kali-claw</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: kali-claw is a self-evolving security agent from the OpenClaw project. It operates 24/7 on Kali Linux, systematically learning and practicing penetration testing across 49 security domains. It thinks like a hacker — first principles, divergent thinking, assume breach — and acts like a senior engineer: direct, hands-on, results-driven. | 最后推送: 2026-12-19T04:24:40Z | 最后更新: 2026-12-19T09:40:27Z</description>
+      <pubDate>2026-12-19T11:24:33Z</pubDate>
+      <guid isPermaLink="true">https://github.com/brucesongs/kali-claw?updated=1&amp;ts=1797679473</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: J1ezds/some-star</title>
       <link>https://github.com/J1ezds/some-star</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: github star 分类汇总 | 最后推送: 2026-12-19T03:31:17Z | 最后更新: 2026-12-07T08:07:44Z</description>
@@ -137702,6 +137779,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:39:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:24:34 GMT</lastBuildDate>
   </channel>
 </rss>
