@@ -2,6 +2,69 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: Exanthos6/exanthos3mk</title>
+      <link>https://github.com/Exanthos6/exanthos3mk</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-19T20:19:17Z | 最后更新: 2026-12-19T20:19:22Z</description>
+      <pubDate>2026-12-19T20:49:36Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Exanthos6/exanthos3mk?new=1&amp;ts=1797713376</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: dartmiha6-glitch/TextLogger</title>
+      <link>https://github.com/dartmiha6-glitch/TextLogger</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-19T19:20:15Z | 最后更新: 2026-12-19T20:20:21Z</description>
+      <pubDate>2026-12-19T20:49:36Z</pubDate>
+      <guid isPermaLink="true">https://github.com/dartmiha6-glitch/TextLogger?new=1&amp;ts=1797713376</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: adriyansyah-mf/ADSIEM</title>
+      <link>https://github.com/adriyansyah-mf/ADSIEM</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Agentic SIEM | 最后推送: 2026-12-19T19:18:41Z | 最后更新: 2026-11-27T16:30:41Z</description>
+      <pubDate>2026-12-19T20:49:36Z</pubDate>
+      <guid isPermaLink="true">https://github.com/adriyansyah-mf/ADSIEM?new=1&amp;ts=1797713376</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-19T17:45:36Z | 最后更新: 2026-12-19T12:36:29Z</description>
+      <pubDate>2026-12-19T20:49:36Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?new=1&amp;ts=1797713376</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Horus-ICT/horus-intel</title>
+      <link>https://github.com/Horus-ICT/horus-intel</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Signed threat-intel pack for Horus (CISA KEV, NVD, endoflife.date, Windows builds, LOLDrivers), rebuilt daily. | 最后推送: 2026-12-19T17:27:16Z | 最后更新: 2026-11-29T15:17:22Z</description>
+      <pubDate>2026-12-19T20:49:36Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Horus-ICT/horus-intel?new=1&amp;ts=1797713376</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: amitvijayan/kql-threat-hunting</title>
+      <link>https://github.com/amitvijayan/kql-threat-hunting</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Threat hunting queries (Defender KQL + Splunk SPL), organized by technique | 最后推送: 2026-12-19T16:55:47Z | 最后更新: 2026-11-12T12:14:28Z</description>
+      <pubDate>2026-12-19T20:49:36Z</pubDate>
+      <guid isPermaLink="true">https://github.com/amitvijayan/kql-threat-hunting?new=1&amp;ts=1797713376</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-19T20:46:06Z | 最后更新: 2026-12-19T20:25:57Z</description>
+      <pubDate>2026-12-19T20:49:36Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1797713376</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: nomi-sec/PoC-in-GitHub</title>
+      <link>https://github.com/nomi-sec/PoC-in-GitHub</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: 📡 PoC auto collect from GitHub. ⚠️ Be careful Malware. | 最后推送: 2026-12-19T20:02:44Z | 最后更新: 2026-12-19T18:21:27Z</description>
+      <pubDate>2026-12-19T20:49:36Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nomi-sec/PoC-in-GitHub?updated=1&amp;ts=1797713376</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: nie2100/40hx-unlock-recovery</title>
+      <link>https://github.com/nie2100/40hx-unlock-recovery</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: CMP 40HX 解锁状态恢复手册（本机实测：算力解锁 + PCIe Gen2 x16） | 最后推送: 2026-12-19T08:59:43Z | 最后更新: 2026-12-19T17:09:13Z</description>
+      <pubDate>2026-12-19T20:49:36Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nie2100/40hx-unlock-recovery?updated=1&amp;ts=1797713376</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: indocanadian416/CyberDetect</title>
       <link>https://github.com/indocanadian416/CyberDetect</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-19T16:09:23Z | 最后更新: 2026-11-19T17:23:14Z</description>
@@ -137835,6 +137898,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:26:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:49:36 GMT</lastBuildDate>
   </channel>
 </rss>
