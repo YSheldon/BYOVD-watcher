@@ -2,6 +2,104 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: nodecoda/Learning-with-Claude</title>
+      <link>https://github.com/nodecoda/Learning-with-Claude</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: 个人学习教材库：AI 编译器 / LLVM 后端 / 系统方向的多章课程（简体中文） | 最后推送: 2026-12-20T03:21:16Z | 最后更新: 2026-11-08T15:59:37Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nodecoda/Learning-with-Claude?new=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Twodragon0/Blog</title>
+      <link>https://github.com/Twodragon0/Blog</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Blog posting | 最后推送: 2026-12-20T02:40:24Z | 最后更新: 2026-11-12T05:41:28Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Twodragon0/Blog?new=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: CrackerCat/feed</title>
+      <link>https://github.com/CrackerCat/feed</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-20T02:21:15Z | 最后更新: 2026-12-19T13:13:46Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/CrackerCat/feed?new=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: arimaML/Defender</title>
+      <link>https://github.com/arimaML/Defender</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: AI Agent Skill for Windows incident response &amp; anti-RAT cleanup. Audits WMI/COM persistence, Defender blind spots, browser remote-debugging hijacks, and removes stealers/RATs (BerserkGuard/ShelbyStream, Starland) safely in read-only-first mode. / AI-скилл для безопасной проверки и очистки Windows от RAT и стиллеров. | 最后推送: 2026-12-20T02:10:30Z | 最后更新: 2026-12-20T02:08:07Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/arimaML/Defender?new=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Nicholas-Michael-Kloster/ablation</title>
+      <link>https://github.com/Nicholas-Michael-Kloster/ablation</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Ablation is an AI-assisted reverse engineering (AIARE) framework | 最后推送: 2026-12-20T02:06:08Z | 最后更新: 2026-12-17T22:11:18Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Nicholas-Michael-Kloster/ablation?new=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: dolboebzxc000-gif/FortniteEsp</title>
+      <link>https://github.com/dolboebzxc000-gif/FortniteEsp</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-20T01:06:50Z | 最后更新: 2026-12-20T01:06:55Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/dolboebzxc000-gif/FortniteEsp?new=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: account-IlIl/BLINK</title>
+      <link>https://github.com/account-IlIl/BLINK</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: BLINK — external FiveM cheat and injection detector for staff screenshares. | 最后推送: 2026-12-20T00:49:57Z | 最后更新: 2026-12-18T18:59:33Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/account-IlIl/BLINK?new=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: brucesongs/kali-claw</title>
+      <link>https://github.com/brucesongs/kali-claw</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: kali-claw is a self-evolving security agent from the OpenClaw project. It operates 24/7 on Kali Linux, systematically learning and practicing penetration testing across 49 security domains. It thinks like a hacker — first principles, divergent thinking, assume breach — and acts like a senior engineer: direct, hands-on, results-driven. | 最后推送: 2026-12-19T23:07:59Z | 最后更新: 2026-12-19T09:40:27Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/brucesongs/kali-claw?new=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: jjam3774/ruby-devops-toolkit</title>
+      <link>https://github.com/jjam3774/ruby-devops-toolkit</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Ruby scripts for Linux and Windows DevOps: file perission SUID/SGID auditing, NTP fleet drift monitorin, and Windows service security auditing via WMI. | 最后推送: 2026-12-19T21:41:54Z | 最后更新: 2026-10-26T15:19:40Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/jjam3774/ruby-devops-toolkit?new=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: ddukbg/devsecops.kr</title>
+      <link>https://github.com/ddukbg/devsecops.kr</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-19T21:26:55Z | 最后更新: 2026-11-26T01:51:07Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ddukbg/devsecops.kr?new=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: drakeaxelrod/drakeaxelrod</title>
+      <link>https://github.com/drakeaxelrod/drakeaxelrod</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Profile Page github repository | 最后推送: 2026-12-19T20:53:51Z | 最后更新: 2026-11-12T01:03:39Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/drakeaxelrod/drakeaxelrod?new=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: shizukutanaka/AeroDriver</title>
+      <link>https://github.com/shizukutanaka/AeroDriver</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Windows driver manager with backup, restore and rollback. WPF app in 10 languages; source distribution. | 最后推送: 2026-12-19T20:44:40Z | 最后更新: 2026-11-14T14:51:46Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/shizukutanaka/AeroDriver?new=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-19T17:45:36Z | 最后更新: 2026-12-20T02:28:51Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: killvxk/gitweekly</title>
+      <link>https://github.com/killvxk/gitweekly</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: 收集各种有趣的github项目 | 最后推送: 2026-12-19T17:25:58Z | 最后更新: 2026-12-20T01:09:15Z</description>
+      <pubDate>2026-12-20T03:23:59Z</pubDate>
+      <guid isPermaLink="true">https://github.com/killvxk/gitweekly?updated=1&amp;ts=1797737039</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: Exanthos6/exanthos3mk</title>
       <link>https://github.com/Exanthos6/exanthos3mk</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-19T20:19:17Z | 最后更新: 2026-12-19T20:19:22Z</description>
@@ -137898,6 +137996,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:49:36 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:23:59 GMT</lastBuildDate>
   </channel>
 </rss>
