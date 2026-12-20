@@ -2,6 +2,41 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: Nicholas-Michael-Kloster/ablation</title>
+      <link>https://github.com/Nicholas-Michael-Kloster/ablation</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Ablation is an AI-assisted reverse engineering (AIARE) framework | 最后推送: 2026-12-20T13:58:08Z | 最后更新: 2026-12-17T22:11:18Z</description>
+      <pubDate>2026-12-20T16:43:45Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Nicholas-Michael-Kloster/ablation?new=1&amp;ts=1797785025</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: kj299/doze_sec</title>
+      <link>https://github.com/kj299/doze_sec</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-20T15:50:40Z | 最后更新: 2026-11-12T12:28:26Z</description>
+      <pubDate>2026-12-20T16:43:45Z</pubDate>
+      <guid isPermaLink="true">https://github.com/kj299/doze_sec?new=1&amp;ts=1797785025</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: BlueShield-Ch4rl13/DetectionLab</title>
+      <link>https://github.com/BlueShield-Ch4rl13/DetectionLab</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Catálogo de detecciones en Sigma (detection-as-code), validadas por CI y convertidas a Wazuh/Splunk/Elastic. Verificado con Atomic Red Team, con cobertura MITRE ATT&amp;CK medida y visualizable en Navigator. | 最后推送: 2026-12-20T11:26:49Z | 最后更新: 2026-11-12T15:24:11Z</description>
+      <pubDate>2026-12-20T16:43:45Z</pubDate>
+      <guid isPermaLink="true">https://github.com/BlueShield-Ch4rl13/DetectionLab?new=1&amp;ts=1797785025</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: CrackerCat/feed</title>
+      <link>https://github.com/CrackerCat/feed</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: No description | 最后推送: 2026-12-20T15:10:01Z | 最后更新: 2026-12-20T13:43:35Z</description>
+      <pubDate>2026-12-20T16:43:45Z</pubDate>
+      <guid isPermaLink="true">https://github.com/CrackerCat/feed?updated=1&amp;ts=1797785025</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: digital-bombyx/smoky</title>
+      <link>https://github.com/digital-bombyx/smoky</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Open-source on-demand antivirus for Windows: YARA and ClamAV file scanning, compromise hunting in processes, memory, persistence and drivers, and Sigma rules on event logs, mapped to MITRE ATT&amp;CK. | 最后推送: 2026-12-20T09:28:03Z | 最后更新: 2026-12-20T14:14:55Z</description>
+      <pubDate>2026-12-20T16:43:45Z</pubDate>
+      <guid isPermaLink="true">https://github.com/digital-bombyx/smoky?updated=1&amp;ts=1797785025</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: Teutades/Teutades</title>
       <link>https://github.com/Teutades/Teutades</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: Perfil e índice de mis repositorios organizado por temas, con descripciones en español. | 最后推送: 2026-12-20T11:23:31Z | 最后更新: 2026-12-20T10:52:09Z</description>
@@ -138129,6 +138164,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:31:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:43:45 GMT</lastBuildDate>
   </channel>
 </rss>
