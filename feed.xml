@@ -2,6 +2,118 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: HydraDragonAntivirus/HydraDragonAntivirus</title>
+      <link>https://github.com/HydraDragonAntivirus/HydraDragonAntivirus</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Dynamic and static analysis with Real Time Malware Analysis with Antivirus for Windows, including open-source XDR (3 EDR projects), ClamAV, YARA-X, machine learning AI, behavioral analysis, Unpacker, Deobfuscator, Decompiler, website signatures, Ghidra, Suricata, Sigma, Kernel, Hypervisior based protection and much more than you can imagine. | 最后推送: 2026-12-25T21:16:28Z | 最后更新: 2026-12-20T05:59:30Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/HydraDragonAntivirus/HydraDragonAntivirus?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: HotCakeX/Harden-Windows-Security</title>
+      <link>https://github.com/HotCakeX/Harden-Windows-Security</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Harden Windows Safely, Securely using Official Supported Microsoft methods and proper explanation | Always up-to-date and works with the latest build of Windows | Provides tools and Guides for Personal, Enterprise, Government and Military security levels | SLSA Level 3 Compliant for Secure Development and Build Process | Apps Available on MS Store✨ | 最后推送: 2026-12-25T20:50:09Z | 最后更新: 2026-12-25T17:20:20Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/HotCakeX/Harden-Windows-Security?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: wklpdev/windows-kernel-leaked-primitives</title>
+      <link>https://github.com/wklpdev/windows-kernel-leaked-primitives</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Signed kernel drivers with unexploited primitives. No CVE, no LOLDrivers, no public PoC. Full analysis included. | 最后推送: 2026-12-25T19:53:18Z | 最后更新: 2026-12-25T19:52:58Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/wklpdev/windows-kernel-leaked-primitives?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: kaushalhemant/soc-telemetry-detection-lab</title>
+      <link>https://github.com/kaushalhemant/soc-telemetry-detection-lab</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Detection engineering lab that tests host, network, and proxy logs against 16 SIGMA rules, with MITRE ATT&amp;CK mapping, Splunk/Elastic exports, and detection metrics. | 最后推送: 2026-12-25T18:42:54Z | 最后更新: 2026-12-25T19:24:46Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/kaushalhemant/soc-telemetry-detection-lab?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: purplesectools/DeepProbe</title>
+      <link>https://github.com/purplesectools/DeepProbe</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: DeepProbe - Memory Forensics Framework | 最后推送: 2026-12-25T17:33:44Z | 最后更新: 2026-05-16T19:17:07Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/purplesectools/DeepProbe?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: indocanadian416/CyberDetect</title>
+      <link>https://github.com/indocanadian416/CyberDetect</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-25T17:27:35Z | 最后更新: 2026-12-22T01:17:01Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/indocanadian416/CyberDetect?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: CyberThreatNet/hunt-lab</title>
+      <link>https://github.com/CyberThreatNet/hunt-lab</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Free threat-hunting queries and detection rules from Cyber-Threat.net Hunt Lab: Sigma, KQL (Microsoft Sentinel, Defender XDR) and Splunk SPL hunts mapped to MITRE ATT&amp;CK, with CISA KEV and EPSS context for each CVE hunt, plus tuning and test notes. Defensive only: no exploit code. | 最后推送: 2026-12-25T17:18:51Z | 最后更新: 2026-12-25T19:08:53Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/CyberThreatNet/hunt-lab?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: amitvijayan/kql-threat-hunting</title>
+      <link>https://github.com/amitvijayan/kql-threat-hunting</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Threat hunting queries (Defender KQL + Splunk SPL), organized by technique | 最后推送: 2026-12-25T16:46:02Z | 最后更新: 2026-11-12T12:14:28Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/amitvijayan/kql-threat-hunting?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: wklpdev/wklpmapper</title>
+      <link>https://github.com/wklpdev/wklpmapper</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: BYOVD kernel driver mapper — physical memory R/W, HalDispatch code cave execution, PiDDB/HashBucket trace cleanup | 最后推送: 2026-12-25T16:26:58Z | 最后更新: 2026-12-25T17:52:26Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/wklpdev/wklpmapper?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: MeTheHan/FrameForge</title>
+      <link>https://github.com/MeTheHan/FrameForge</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Anti-cheat safe, closed-loop AI PC game optimizer for Windows. 4D Pareto + self-learning ML, 5s silicon bench, PresentMon proof &amp; 1-click SHA-256 undo. | 最后推送: 2026-12-25T16:25:54Z | 最后更新: 2026-12-23T15:17:47Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/MeTheHan/FrameForge?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Barnes70/TLCTC</title>
+      <link>https://github.com/Barnes70/TLCTC</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Top Level Cyber Threat Clusters Reference | 最后推送: 2026-12-25T15:32:02Z | 最后更新: 2026-12-25T15:49:26Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Barnes70/TLCTC?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: jahid-ekbal/cpp-forensic-engine</title>
+      <link>https://github.com/jahid-ekbal/cpp-forensic-engine</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-25T14:48:30Z | 最后更新: 2026-06-18T10:45:51Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/jahid-ekbal/cpp-forensic-engine?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: BlueShield-Ch4rl13/DetectionLab</title>
+      <link>https://github.com/BlueShield-Ch4rl13/DetectionLab</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Catálogo de detecciones en Sigma (detection-as-code), validadas por CI y convertidas a Wazuh/Splunk/Elastic. Verificado con Atomic Red Team, con cobertura MITRE ATT&amp;CK medida y visualizable en Navigator. | 最后推送: 2026-12-25T12:53:57Z | 最后更新: 2026-11-12T15:24:11Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/BlueShield-Ch4rl13/DetectionLab?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Gorstaks/Behavedr</title>
+      <link>https://github.com/Gorstaks/Behavedr</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Behavioral EDR agent with real-time detection and configurable response. | 最后推送: 2026-12-25T12:29:52Z | 最后更新: 2026-12-24T10:12:56Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Gorstaks/Behavedr?new=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-25T22:20:07Z | 最后更新: 2026-12-25T16:36:20Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: nomi-sec/PoC-in-GitHub</title>
+      <link>https://github.com/nomi-sec/PoC-in-GitHub</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: 📡 PoC auto collect from GitHub. ⚠️ Be careful Malware. | 最后推送: 2026-12-25T19:55:16Z | 最后更新: 2026-12-25T15:08:23Z</description>
+      <pubDate>2026-12-25T22:25:16Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nomi-sec/PoC-in-GitHub?updated=1&amp;ts=1798237516</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: killvxk/gitweekly</title>
       <link>https://github.com/killvxk/gitweekly</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: 收集各种有趣的github项目 | 最后推送: 2026-12-25T12:44:44Z | 最后更新: 2026-12-20T01:09:15Z</description>
@@ -139781,6 +139893,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:58:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:25:16 GMT</lastBuildDate>
   </channel>
 </rss>
