@@ -2,6 +2,153 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: dirksan28/nvidia-p104-gen2</title>
+      <link>https://github.com/dirksan28/nvidia-p104-gen2</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: PCIe Gen2 x4 unlock for the NVIDIA P104-100 (10de:1b87): DKMS kernel-module patch, Debian package, sources and reproduction guide. | 最后推送: 2026-12-27T12:16:52Z | 最后更新: 2026-12-26T11:59:17Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/dirksan28/nvidia-p104-gen2?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: lwierzbicki/awesome-hacking-tools</title>
+      <link>https://github.com/lwierzbicki/awesome-hacking-tools</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: A curated, categorized and searchable directory of offensive-security tools. | 最后推送: 2026-12-27T11:13:55Z | 最后更新: 2026-12-27T11:14:56Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/lwierzbicki/awesome-hacking-tools?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: aeterna/aeterna-rongroi</title>
+      <link>https://github.com/aeterna/aeterna-rongroi</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Free, offline, open-source FiveM PC check &amp; screenshare (SS) tool — scans a Windows PC for cheat traces and shows the evidence, never a "clean" verdict. | โปรแกรมเช็คโปร/ตรวจเครื่อง FiveM ฟรี ทำงาน offline | 最后推送: 2026-12-27T12:29:24Z | 最后更新: 2026-12-24T08:03:31Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/aeterna/aeterna-rongroi?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: bob-dev-byovd/bmuk</title>
+      <link>https://github.com/bob-dev-byovd/bmuk</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: bob-dev-byocd official web page | 最后推送: 2026-12-27T10:01:50Z | 最后更新: 2026-10-26T05:09:19Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/bob-dev-byovd/bmuk?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: b1ank1108/awesome-stars</title>
+      <link>https://github.com/b1ank1108/awesome-stars</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: my starred repositories, powered by LLM-Star-Classifier | 最后推送: 2026-12-27T09:38:31Z | 最后更新: 2026-12-21T03:15:25Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/b1ank1108/awesome-stars?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: IHackPy/CyberFeed</title>
+      <link>https://github.com/IHackPy/CyberFeed</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Self-updating daily Cybersecurity &amp; Threat Intelligence Brain Map aggregating CISA KEV, NVD CVEs, NIST, and threat feeds via Gemini AI &amp; Cytoscape.js. | 最后推送: 2026-12-27T08:20:15Z | 最后更新: 2026-12-12T15:45:07Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/IHackPy/CyberFeed?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-27T08:09:31Z | 最后更新: 2026-12-27T04:55:56Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Nicholas-Michael-Kloster/ablation</title>
+      <link>https://github.com/Nicholas-Michael-Kloster/ablation</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Ablation is an AI-assisted reverse engineering (AIARE) framework | 最后推送: 2026-12-27T07:35:14Z | 最后更新: 2026-12-27T02:46:43Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Nicholas-Michael-Kloster/ablation?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Teutades/Teutades</title>
+      <link>https://github.com/Teutades/Teutades</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Perfil e índice de mis repositorios organizado por temas, con descripciones en español. | 最后推送: 2026-12-27T07:28:37Z | 最后更新: 2026-12-20T10:52:09Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Teutades/Teutades?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: YuanNeoMax/YuanGuardHV-SVM-Stealth-Hypervisor</title>
+      <link>https://github.com/YuanNeoMax/YuanGuardHV-SVM-Stealth-Hypervisor</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: AMD-V SVM/NPT stealth hypervisor (YuanGuardHV) | 最后推送: 2026-12-27T07:22:56Z | 最后更新: 2026-12-22T12:01:19Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/YuanNeoMax/YuanGuardHV-SVM-Stealth-Hypervisor?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: w00tzenheimer/feed</title>
+      <link>https://github.com/w00tzenheimer/feed</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: An auto updating feed based on the folks I follow in case I miss something. | 最后推送: 2026-12-27T07:03:18Z | 最后更新: 2026-12-21T15:59:58Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/w00tzenheimer/feed?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: adammoi/toshiba-c55b-pwm-fix</title>
+      <link>https://github.com/adammoi/toshiba-c55b-pwm-fix</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Native zero-flicker hardware PWM backlight dimming below Windows 0% (54% -&gt; 0.32%) for Toshiba Satellite C55-B (Intel HD 4400) via Intel IGD OpRegion BCLM &amp; ASLE PFMB | 最后推送: 2026-12-27T06:39:33Z | 最后更新: 2026-12-27T06:38:37Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/adammoi/toshiba-c55b-pwm-fix?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: rommel193911-sudo/cmp30hx-unlocker</title>
+      <link>https://github.com/rommel193911-sudo/cmp30hx-unlocker</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Volatile UEFI unlocker for NVIDIA CMP 30HX (TU116, 10de:2189): PCIe 3.0 x16, NVDEC0/NVENC0 video decode/encode, 8 GiB ReBAR, optional 24-SM TPC unlock, and Zero-BYOVD Windows Gen3 tool. Zero VBIOS/OTP flashing. | 最后推送: 2026-12-27T06:15:00Z | 最后更新: 2026-12-27T10:12:12Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/rommel193911-sudo/cmp30hx-unlocker?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: cccman9194/Recus-Security</title>
+      <link>https://github.com/cccman9194/Recus-Security</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Recus Security v3.0.0 (Omnishield) - Endpoint, Network Intrusion, Link &amp; Ransomware Defense Suite for Windows | 最后推送: 2026-12-27T06:03:09Z | 最后更新: 2026-12-27T00:50:25Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/cccman9194/Recus-Security?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: voidresearcher/voidresearcher.github.io</title>
+      <link>https://github.com/voidresearcher/voidresearcher.github.io</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: offensive security knowledge-base | 最后推送: 2026-12-27T05:56:30Z | 最后更新: 2026-12-27T06:12:21Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/voidresearcher/voidresearcher.github.io?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: didntchooseaname/loldrivers-database</title>
+      <link>https://github.com/didntchooseaname/loldrivers-database</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: LolDrivers Database is a project based on loldrivers.io with enhanced filtering, searching capabilities as well as a Microsoft drivers blocklist check. | 最后推送: 2026-12-27T05:53:59Z | 最后更新: 2026-12-14T13:27:58Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/didntchooseaname/loldrivers-database?new=1&amp;ts=1798374814</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: rushdv/cryptomining-malware-detection</title>
+      <link>https://github.com/rushdv/cryptomining-malware-detection</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Research knowledge base and logbook on automated detection of evasive Windows cryptomining malware (cryptojacking). | 最后推送: 2026-12-27T05:29:43Z | 最后更新: 2026-12-27T05:29:40Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/rushdv/cryptomining-malware-detection?new=1&amp;ts=1798374815</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: grisuno/CVE-2022-22077</title>
+      <link>https://github.com/grisuno/CVE-2022-22077</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: CVE-2022-22077 is a high-severity vulnerability (CVSS score 7.8) affecting the RTCore64.sys driver distributed with MSI Center | 最后推送: 2026-12-27T04:19:02Z | 最后更新: 2026-12-04T02:42:53Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/grisuno/CVE-2022-22077?new=1&amp;ts=1798374815</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: GhostTroops/TOP</title>
+      <link>https://github.com/GhostTroops/TOP</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: TOP All bugbounty pentesting CVE-2023- POC Exp  RCE example payload  Things | 最后推送: 2026-12-27T04:00:02Z | 最后更新: 2026-12-26T11:03:02Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/GhostTroops/TOP?new=1&amp;ts=1798374815</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-27T12:22:43Z | 最后更新: 2026-12-27T06:51:48Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1798374815</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: nomi-sec/PoC-in-GitHub</title>
+      <link>https://github.com/nomi-sec/PoC-in-GitHub</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: 📡 PoC auto collect from GitHub. ⚠️ Be careful Malware. | 最后推送: 2026-12-27T07:55:15Z | 最后更新: 2026-12-27T11:31:06Z</description>
+      <pubDate>2026-12-27T12:33:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nomi-sec/PoC-in-GitHub?updated=1&amp;ts=1798374815</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: J1ezds/some-star</title>
       <link>https://github.com/J1ezds/some-star</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: github star 分类汇总 | 最后推送: 2026-12-27T03:52:22Z | 最后更新: 2026-12-07T08:07:44Z</description>
@@ -140292,6 +140439,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:58:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:33:35 GMT</lastBuildDate>
   </channel>
 </rss>
