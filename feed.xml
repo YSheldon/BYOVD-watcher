@@ -2,6 +2,160 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: oyesanyf/AgentOctopus</title>
+      <link>https://github.com/oyesanyf/AgentOctopus</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Single-binary Rust deterministic agent containment runtime complementing google/agentmesh: AWS Cedar, Wasmtime, OS sandboxes, RT-ASP, universal all-OS kernel patcher &amp; zero-breakout shield, &lt;2ms pre-spawn REA gate, and UnifiedSecurityShield (SBOM + runtime guard). | 最后推送: 2026-12-30T22:51:00Z | 最后更新: 2026-11-22T11:49:14Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/oyesanyf/AgentOctopus?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: casiwav/Pc-Manager</title>
+      <link>https://github.com/casiwav/Pc-Manager</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-30T21:44:17Z | 最后更新: 2026-12-15T19:30:03Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/casiwav/Pc-Manager?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: indocanadian416/CyberDetect</title>
+      <link>https://github.com/indocanadian416/CyberDetect</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-30T21:28:17Z | 最后更新: 2026-12-22T01:17:01Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/indocanadian416/CyberDetect?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Barnes70/TLCTC</title>
+      <link>https://github.com/Barnes70/TLCTC</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Top Level Cyber Threat Clusters Reference | 最后推送: 2026-12-30T20:48:28Z | 最后更新: 2026-12-25T15:49:26Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Barnes70/TLCTC?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: tyx-git/ctf-agents-team</title>
+      <link>https://github.com/tyx-git/ctf-agents-team</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: A unified CTF challenge-solving orchestration system for Claude Code. Provides reconnaissance, classification, specialist dispatch, flag verification, and detailed writeup generation — all driven by a single slash command. | 最后推送: 2026-12-30T20:06:32Z | 最后更新: 2026-07-13T00:26:06Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/tyx-git/ctf-agents-team?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: killvxk/gitweekly</title>
+      <link>https://github.com/killvxk/gitweekly</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: 收集各种有趣的github项目 | 最后推送: 2026-12-30T19:46:28Z | 最后更新: 2026-12-28T17:27:17Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/killvxk/gitweekly?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: jjam3774/ruby-devops-toolkit</title>
+      <link>https://github.com/jjam3774/ruby-devops-toolkit</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Ruby scripts for Linux and Windows DevOps: file perission SUID/SGID auditing, NTP fleet drift monitorin, and Windows service security auditing via WMI. | 最后推送: 2026-12-30T19:16:14Z | 最后更新: 2026-10-26T15:19:40Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/jjam3774/ruby-devops-toolkit?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: honeyx86/byovdmap-rs</title>
+      <link>https://github.com/honeyx86/byovdmap-rs</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: a modular unsigned driver mapper written in Rust | 最后推送: 2026-12-30T19:14:16Z | 最后更新: 2026-12-30T21:22:47Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/honeyx86/byovdmap-rs?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: mayday5000/BootTrust</title>
+      <link>https://github.com/mayday5000/BootTrust</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Boot-to-OS Security Auditing &amp; Verification Toolkit: Audits UEFI PKI, TPM 2.0 measured boot, and Windows VBS/HVCI boundaries using offline analyzers, native UEFI/Win32 diagnostics, and an optional QEMU/OVMF validation harness. | 最后推送: 2026-12-30T18:58:46Z | 最后更新: 2026-12-30T18:57:29Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/mayday5000/BootTrust?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: HotCakeX/Harden-Windows-Security</title>
+      <link>https://github.com/HotCakeX/Harden-Windows-Security</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Harden Windows Safely, Securely using Official Supported Microsoft methods and proper explanation | Always up-to-date and works with the latest build of Windows | Provides tools and Guides for Personal, Enterprise, Government and Military security levels | SLSA Level 3 Compliant for Secure Development and Build Process | Apps Available on MS Store✨ | 最后推送: 2026-12-30T18:56:46Z | 最后更新: 2026-12-30T22:36:41Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/HotCakeX/Harden-Windows-Security?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: seliyyah/recollect-dfir</title>
+      <link>https://github.com/seliyyah/recollect-dfir</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Blue-team Windows DFIR live-response collector in PowerShell. Captures memory, volatile state, registry, event logs, NTFS metadata and more in order of volatility, orchestrating KAPE, EZ Tools, Sysinternals and Velociraptor, with hashed, manifest-documented output. | 最后推送: 2026-12-30T18:55:48Z | 最后更新: 2026-11-12T12:21:00Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/seliyyah/recollect-dfir?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: aprilsmeeow/vigil</title>
+      <link>https://github.com/aprilsmeeow/vigil</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Free, lightweight Windows security that stays out of your way — built for gamers who run cheats and for anyone who wants a clean PC, with no subscription. Windows 11 23H2, 24H2, 25H2 and 26H2; no Linux support. Latest: v1.2.9. | 最后推送: 2026-12-30T18:05:35Z | 最后更新: 2026-12-30T18:05:39Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/aprilsmeeow/vigil?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: bjianhang/deepinsight-threat-research</title>
+      <link>https://github.com/bjianhang/deepinsight-threat-research</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Real-stack network threat research: byte-level wire dissections, attack-vs-benign benchmark PCAPs, 2-byte TCP slicing harnesses &amp; Wireshark hunting kits for EDR-blind &amp; AI-era intrusions — by DeepInsight Security (https://disec.dev) | 最后推送: 2026-12-30T17:40:53Z | 最后更新: 2026-12-30T16:14:53Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/bjianhang/deepinsight-threat-research?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: dioxide-bot/g-command</title>
+      <link>https://github.com/dioxide-bot/g-command</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Lightweight, Riot Vanguard &amp; VAC safe Alienware Command Center alternative for Dell G-Series laptops — Keyboard RGB (AlienFX V4 / Darfon V5), Full-Speed Fans / G-Mode, BIOS OC / TCC &amp; NVIDIA GPU Tuning, Valorant &amp; CS2 Auto-Profiles, &lt;= 385 MB RAM. | 最后推送: 2026-12-30T16:56:09Z | 最后更新: 2026-12-30T16:56:11Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/dioxide-bot/g-command?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: amitvijayan/kql-threat-hunting</title>
+      <link>https://github.com/amitvijayan/kql-threat-hunting</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Threat hunting queries (Defender KQL + Splunk SPL), organized by technique | 最后推送: 2026-12-30T16:49:27Z | 最后更新: 2026-11-12T12:14:28Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/amitvijayan/kql-threat-hunting?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: DonMorpheus/downtime</title>
+      <link>https://github.com/DonMorpheus/downtime</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Windows Update unpatch, lockdown &amp; failsafe recovery toolkit (Coffee BOF) + standalone Linux MSI payload packer | 最后推送: 2026-12-30T16:10:39Z | 最后更新: 2026-12-30T11:45:26Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/DonMorpheus/downtime?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: lastime1650/Kernel_Based_ProcessMemory_Editor</title>
+      <link>https://github.com/lastime1650/Kernel_Based_ProcessMemory_Editor</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Windows 커널 메모리 편집기 · Kernel process memory editor · Windows 内核进程内存编辑器 · Editor de memoria de procesos Windows | KO/EN/中文/ES docs | 最后推送: 2026-12-30T15:40:17Z | 最后更新: 2026-10-22T02:53:54Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/lastime1650/Kernel_Based_ProcessMemory_Editor?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: dotadragon/Win-Tripwire</title>
+      <link>https://github.com/dotadragon/Win-Tripwire</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: A bait to the info stealers that grabs fake info and all instead of your real passwords and tokens  | 最后推送: 2026-12-30T15:04:41Z | 最后更新: 2026-12-09T15:38:07Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/dotadragon/Win-Tripwire?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: CyberThreatNet/hunt-lab</title>
+      <link>https://github.com/CyberThreatNet/hunt-lab</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Free threat-hunting queries and detection rules from Cyber-Threat.net Hunt Lab: Sigma, KQL (Microsoft Sentinel, Defender XDR) and Splunk SPL hunts mapped to MITRE ATT&amp;CK, with CISA KEV and EPSS context for each CVE hunt, plus tuning and test notes. Defensive only: no exploit code. | 最后推送: 2026-12-30T22:46:26Z | 最后更新: 2026-12-30T15:39:15Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/CyberThreatNet/hunt-lab?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: oyesanyf/OshoosiClaw</title>
+      <link>https://github.com/oyesanyf/OshoosiClaw</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Autonomous Rust EDR, 7-Ring Cedar AI Agent Containment Mesh, eBPF/ETW Kernel Telemetry &amp; Binary Reverse Engineering Platform | 最后推送: 2026-12-30T23:11:53Z | 最后更新: 2026-12-07T16:08:56Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/oyesanyf/OshoosiClaw?new=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: HydraDragonAntivirus/HydraDragonAntivirus</title>
+      <link>https://github.com/HydraDragonAntivirus/HydraDragonAntivirus</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Dynamic and static analysis with Real Time Malware Analysis with Antivirus for Windows, including open-source XDR (3 EDR projects), ClamAV, YARA-X, machine learning AI, behavioral analysis, Unpacker, Deobfuscator, Decompiler, website signatures, Ghidra, Suricata, Sigma, Kernel, Hypervisior based protection and much more than you can imagine. | 最后推送: 2026-12-30T23:01:47Z | 最后更新: 2026-12-30T21:59:18Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/HydraDragonAntivirus/HydraDragonAntivirus?updated=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: nomi-sec/PoC-in-GitHub</title>
+      <link>https://github.com/nomi-sec/PoC-in-GitHub</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: 📡 PoC auto collect from GitHub. ⚠️ Be careful Malware. | 最后推送: 2026-12-30T19:58:16Z | 最后更新: 2026-12-30T20:30:25Z</description>
+      <pubDate>2026-12-30T23:12:48Z</pubDate>
+      <guid isPermaLink="true">https://github.com/nomi-sec/PoC-in-GitHub?updated=1&amp;ts=1798672368</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: kernullist/kn-live-dbg</title>
       <link>https://github.com/kernullist/kn-live-dbg</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: Windows kernel research tool. Looks like a debugger, but it is not a debugger. It uses a kernel driver to provide a WinDbg-like live kernel debugging experience from a TUI console. | 最后推送: 2026-12-30T13:33:20Z | 最后更新: 2026-12-20T01:37:12Z</description>
@@ -141503,6 +141657,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:34:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:12:48 GMT</lastBuildDate>
   </channel>
 </rss>
