@@ -2,6 +2,104 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: zhangtony666/Security-Top4-Papers</title>
+      <link>https://github.com/zhangtony666/Security-Top4-Papers</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: 四大安全会议论文分类 | IEEE S&amp;P · USENIX Security · ACM CCS · NDSS | 2021–2026 年，6,029 篇主会论文，27 个研究方向 | 最后推送: 2027-01-02T12:38:32Z | 最后更新: 2027-01-02T12:27:25Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/zhangtony666/Security-Top4-Papers?new=1&amp;ts=1798894554</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: wwwwwwwwwwwwwwy/chegan-detection-tool</title>
+      <link>https://github.com/wwwwwwwwwwwwwwy/chegan-detection-tool</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: 车干的检测工具 · SilverFox Sentinel｜Windows 本机行为监测：进程 / 联网心跳 / 系统痕迹 / 内核事件与注入扫描 / 应急隔离。 | 最后推送: 2027-01-02T12:22:21Z | 最后更新: 2026-12-16T15:29:51Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/wwwwwwwwwwwwwwy/chegan-detection-tool?new=1&amp;ts=1798894554</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: f0rlinux-git/WhyCrash</title>
+      <link>https://github.com/f0rlinux-git/WhyCrash</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Local-first Windows 10/11 BSOD, Event Log, LiveKernel &amp; Disk SMART analyzer (EN/TR/ES) with Safe Repair Toolbox, Snapshot Diff, Tray Sentinel, PDF/ZIP reports &amp; Local/Cloud AI | 最后推送: 2027-01-02T11:34:10Z | 最后更新: 2026-12-25T20:24:00Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/f0rlinux-git/WhyCrash?new=1&amp;ts=1798894554</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Oleglog/windows-perf-engineer</title>
+      <link>https://github.com/Oleglog/windows-perf-engineer</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Evidence-first Windows 10/11 performance engineering, low-latency tuning, and kernel/driver diagnostics skill | 最后推送: 2027-01-02T11:23:20Z | 最后更新: 2027-01-02T11:23:24Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Oleglog/windows-perf-engineer?new=1&amp;ts=1798894555</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: redwan-cse/cybersecurity-research</title>
+      <link>https://github.com/redwan-cse/cybersecurity-research</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Cybersecurity threat models, Sigma detection rules, Falco policies, and blue team hardening artifacts from blogs.redwan.work | 最后推送: 2027-01-02T11:16:41Z | 最后更新: 2026-12-14T09:34:13Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/redwan-cse/cybersecurity-research?new=1&amp;ts=1798894555</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: hquip/Guardian</title>
+      <link>https://github.com/hquip/Guardian</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Windows / Linux 主机应急响应（DFIR）排查工具（纯 Go、无 CGO、单文件） | 最后推送: 2027-01-02T11:15:12Z | 最后更新: 2026-12-29T08:12:58Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/hquip/Guardian?new=1&amp;ts=1798894555</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: pwnedl0l/vesper</title>
+      <link>https://github.com/pwnedl0l/vesper</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Fast single binary Windows local privilege escalation (LPE), persistence, and BYOVD auditor. Live ACL write checks, MITRE ATT&amp;CK mapping, risk scoring, and remediation plans. Console, JSON, SARIF, and HTML output. | 最后推送: 2027-01-02T09:52:53Z | 最后更新: 2026-12-17T14:45:45Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/pwnedl0l/vesper?new=1&amp;ts=1798894555</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Luciftias/BlueShield</title>
+      <link>https://github.com/Luciftias/BlueShield</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Windows 10/11 BSOD diagnostic &amp; recovery toolkit (PowerShell) | 最后推送: 2027-01-02T08:56:46Z | 最后更新: 2026-05-31T11:25:06Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Luciftias/BlueShield?new=1&amp;ts=1798894555</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: IHackPy/CyberFeed</title>
+      <link>https://github.com/IHackPy/CyberFeed</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Self-updating daily Cybersecurity &amp; Threat Intelligence Brain Map aggregating CISA KEV, NVD CVEs, NIST, and threat feeds via Gemini AI &amp; Cytoscape.js. | 最后推送: 2027-01-02T08:51:53Z | 最后更新: 2026-12-12T15:45:07Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/IHackPy/CyberFeed?new=1&amp;ts=1798894555</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: didntchooseaname/loldrivers-database</title>
+      <link>https://github.com/didntchooseaname/loldrivers-database</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: LolDrivers Database is a project based on loldrivers.io with enhanced filtering, searching capabilities as well as a Microsoft drivers blocklist check. | 最后推送: 2027-01-02T06:35:42Z | 最后更新: 2026-12-14T13:27:58Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/didntchooseaname/loldrivers-database?new=1&amp;ts=1798894555</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: HotCakeX/Harden-Windows-Security</title>
+      <link>https://github.com/HotCakeX/Harden-Windows-Security</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Harden Windows Safely, Securely using Official Supported Microsoft methods and proper explanation | Always up-to-date and works with the latest build of Windows | Provides tools and Guides for Personal, Enterprise, Government and Military security levels | SLSA Level 3 Compliant for Secure Development and Build Process | Apps Available on MS Store✨ | 最后推送: 2027-01-02T05:55:00Z | 最后更新: 2027-01-02T12:39:55Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/HotCakeX/Harden-Windows-Security?new=1&amp;ts=1798894555</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: xrip/cmp50hx-unlock</title>
+      <link>https://github.com/xrip/cmp50hx-unlock</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Unlocks full compute, PCIe Gen3, full non defective SMs, Ray Tracing, NVENC/NVDEC and ReBar support for CMP 50HX mining cards. One click install.  | 最后推送: 2027-01-02T12:47:01Z | 最后更新: 2027-01-02T00:45:02Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/xrip/cmp50hx-unlock?new=1&amp;ts=1798894555</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: GhostTroops/TOP</title>
+      <link>https://github.com/GhostTroops/TOP</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: TOP All bugbounty pentesting CVE-2023- POC Exp  RCE example payload  Things | 最后推送: 2027-01-02T04:39:18Z | 最后更新: 2027-01-01T21:17:08Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/GhostTroops/TOP?new=1&amp;ts=1798894555</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2027-01-02T12:49:45Z | 最后更新: 2027-01-02T10:46:20Z</description>
+      <pubDate>2027-01-02T12:55:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1798894555</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: J1ezds/some-star</title>
       <link>https://github.com/J1ezds/some-star</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: github star 分类汇总 | 最后推送: 2027-01-02T04:30:04Z | 最后更新: 2026-12-07T08:07:44Z</description>
@@ -142378,6 +142476,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:38:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:55:55 GMT</lastBuildDate>
   </channel>
 </rss>
