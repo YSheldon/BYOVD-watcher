@@ -2,6 +2,55 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: J1ezds/some-star</title>
+      <link>https://github.com/J1ezds/some-star</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: github star 分类汇总 | 最后推送: 2027-01-02T04:30:04Z | 最后更新: 2026-12-07T08:07:44Z</description>
+      <pubDate>2027-01-02T04:38:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/J1ezds/some-star?new=1&amp;ts=1798864714</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: ochmunkh/Tatar-Triage</title>
+      <link>https://github.com/ochmunkh/Tatar-Triage</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Offline DFIR triage collector for Windows (PowerShell) and Linux (Bash). Read-only, runs as a standard user, hashed evidence, one JSON schema with ATT&amp;CK tags. | 最后推送: 2027-01-02T04:16:10Z | 最后更新: 2026-11-18T11:58:01Z</description>
+      <pubDate>2027-01-02T04:38:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ochmunkh/Tatar-Triage?new=1&amp;ts=1798864714</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Twodragon0/Blog</title>
+      <link>https://github.com/Twodragon0/Blog</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Blog posting | 最后推送: 2027-01-02T03:56:54Z | 最后更新: 2026-11-12T05:41:28Z</description>
+      <pubDate>2027-01-02T04:38:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Twodragon0/Blog?new=1&amp;ts=1798864714</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: Nop3z/IOTsec-all-in-one</title>
+      <link>https://github.com/Nop3z/IOTsec-all-in-one</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: 收集IOT安全相关资料 | 最后推送: 2027-01-02T02:15:59Z | 最后更新: 2026-12-23T02:54:10Z</description>
+      <pubDate>2027-01-02T04:38:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/Nop3z/IOTsec-all-in-one?new=1&amp;ts=1798864714</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: BenjiTrapp/transportable-detonation-chamber</title>
+      <link>https://github.com/BenjiTrapp/transportable-detonation-chamber</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: 💣 Boxed Windows 11 malware detonation lab - Vagrant + Hyper-V powered, with Detonator, Fibratus (ETW), Rustinel (Sigma/YARA/IOC), LitterBox and a unified Web UI for automated sample analysis | 最后推送: 2027-01-01T23:53:33Z | 最后更新: 2026-12-20T02:46:38Z</description>
+      <pubDate>2027-01-02T04:38:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/BenjiTrapp/transportable-detonation-chamber?new=1&amp;ts=1798864714</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: drakeaxelrod/drakeaxelrod</title>
+      <link>https://github.com/drakeaxelrod/drakeaxelrod</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Profile Page github repository | 最后推送: 2027-01-01T23:15:45Z | 最后更新: 2026-11-12T01:03:39Z</description>
+      <pubDate>2027-01-02T04:38:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/drakeaxelrod/drakeaxelrod?new=1&amp;ts=1798864714</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: joaocunhaciberseguranca-glitch/aegis-open</title>
+      <link>https://github.com/joaocunhaciberseguranca-glitch/aegis-open</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Zero-dependency, offline-first cyber defense platform (Windows, Linux, macOS): OS auditing, dry-run hardening, RBVM (KEV/EPSS), Anti-Ransomware FIM 2.0, live memory hunter, behavioral NDR, DFIR triage, dwell-time sentinel, deterministic AI/MCP guard &amp; offline ISO 27001/NIS2 Fleet GRC dossiers. | 最后推送: 2027-01-02T01:58:07Z | 最后更新: 2027-01-02T02:15:51Z</description>
+      <pubDate>2027-01-02T04:38:34Z</pubDate>
+      <guid isPermaLink="true">https://github.com/joaocunhaciberseguranca-glitch/aegis-open?updated=1&amp;ts=1798864714</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: Vitorius-Crazy-Alchemy/Crazy-Alchemy-AV</title>
       <link>https://github.com/Vitorius-Crazy-Alchemy/Crazy-Alchemy-AV</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: Crazy Alchemy AV &amp; Firewall | 最后推送: 2027-01-01T23:00:43Z | 最后更新: 2026-12-06T07:20:50Z</description>
@@ -142329,6 +142378,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:11:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:38:34 GMT</lastBuildDate>
   </channel>
 </rss>
